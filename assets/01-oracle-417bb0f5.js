@@ -1,0 +1,1 @@
+const a="data:image/jpeg;base64,CjxpbWcgIGFsdD0iQSBteXN0ZXJpb3VzIGhvb2RlZCBmaWd1cmUgaW4gYSBuZW9uLWxpdCBhbGxleSwgZmFjZSBvYnNjdXJlZCBieSBzaGFkb3ciIHNyYz0iaHR0cHM6Ly9pbWFnZXMudW5zcGxhc2guY29tL3Bob3RvLTE1MjYyMTA2ODE5MDktOGJlN2Q3ODhjM2RhIiAvPgo=";export{a as default};

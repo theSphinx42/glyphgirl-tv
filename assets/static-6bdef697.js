@@ -1,0 +1,1 @@
+const b="data:image/gif;base64,CjxpbWcgIGFsdD0iQW5pbWF0ZWQgZ2lmIG9mIHRlbGV2aXNpb24gc3RhdGljIHdpdGggbmVvbiBjb2xvciBkaXN0b3J0aW9ucyIgc3JjPSJodHRwczovL2ltYWdlcy51bnNwbGFzaC5jb20vcGhvdG8tMTYwNjg1NzIwMDU0My0zZGEwODQyOGM3ODYiIC8+Cg==";export{b as default};
